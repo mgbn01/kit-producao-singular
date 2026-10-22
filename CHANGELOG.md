@@ -1,0 +1,54 @@
+# Histórico
+
+## 1.5.1 — 2026-10-22
+
+- Licença MIT da Singular TEC para o kit; as adaptações de terceiros mantêm as licenças em `licenses/`.
+
+## 1.5 — 2026-10-16
+
+- Delegação proporcional: delegar quando compensa, menor capacidade suficiente, briefing com aceite e checks, um escritor por arquivo e conferência do diff pelo agente principal.
+- Continuidade de execução: status não interrompe o trabalho, bloqueio só para o que depende dele e retomada conferida em Git, arquivos e processos reais.
+- Revisão de entrada não confiável para PR de terceiro, upstream de fork, skill, plugin e script, com tabela de afirmações e leitura estática antes de executar.
+- Roteiro de adoção em projeto existente, com matriz de estados (validado, configurado sem execução, reaproveitado, inaplicável, bloqueado).
+- Instruções do projeto como mapa curto e correção de regra recorrente na causa.
+- Focos complementares de revisão, escolhidos pelo que o diff toca.
+- Agente principal atualizado para Codex ou Claude Code no ambiente de origem.
+- Adaptações do Vibe Coding Toolkit `f13bb35`; Wize conferido sem mudanças no `main`.
+- Corrigidos três links do mapa de origens que apontavam para `SKILL.md` em vez de `skill.md`.
+
+## 1.4 — 2026-09-25
+
+- Escada de reuso antes de código novo e piso de segurança que a simplicidade não corta, agora no bloco de instruções.
+- Perspectiva de subtração na revisão: o que apagar, com o substituto nomeado e o total de linhas economizáveis.
+- Marcador `kps-debt:` para atalhos deliberados, com limite, gatilho de revisão e comando de levantamento.
+- Modelo de checklist de progresso com regra de evidência.
+- Higiene de escrita na verificação de documentos e criativos.
+- Adaptações do Wize Development Kit 0.22.0 e do Ponytail com origem fixada por commit e licenças preservadas.
+
+## 1.3 — 2026-09-11
+
+- Comandos oficiais por projeto com fonte, diretório e estado de verificação.
+- Memória de aprendizados com índice curto e confirmação antes de mover conteúdo.
+- Adoção gradual de regras de qualidade, distinguindo legado, regressões e alterações de configuração.
+- Revisão com localização, gravidade, cenário de falha e síntese validada pelo agente principal.
+- Adaptações do Vibe Coding Toolkit com origem fixada por commit e licença preservada; sem instalação de ferramentas ou painel obrigatório de revisores.
+
+## 1.2 — 2026-09-11
+
+- Preparação do repositório GitHub com apresentação da metodologia, guia de adoção e exemplos.
+- Resumo portátil de instruções para integração manual, preservando configurações existentes.
+- Documentação da revisão independente e dos critérios de seleção do modelo.
+- Configurações pessoais e backups excluídos do versionamento.
+
+## 1.1 — 2026-09-11
+
+- Nome definido como Kit de Produção Singular (KPS).
+- Modelo revisor desvinculado de fornecedor e assinatura, com seleção por capacidade, disponibilidade e custo-benefício.
+- Uso de assinatura, ferramenta integrada ou API configurada e autorizada previsto na metodologia.
+
+## 1.0 — 2026-09-11
+
+- Consolidação do fluxo de entender, planejar, executar, verificar e entregar.
+- Integração de GSD, CodeGraph, princípios de Karpathy e skills de domínio.
+- Modelos de descoberta de produto e rastreabilidade adaptados do Wize 0.17.0, com licença preservada.
+- Primeira adoção nas instruções globais do ambiente de origem.

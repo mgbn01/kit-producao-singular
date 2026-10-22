@@ -1,0 +1,8 @@
+# Configurações e cópias locais: nunca publicar.
+/backups/
+/AGENTS.global.before-kpm.txt
+.DS_Store
+.env
+.env.*
+*.pem
+*.key
