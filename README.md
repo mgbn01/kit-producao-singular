@@ -4,7 +4,7 @@
 
 O **KPS** é a metodologia de produção da Singular para trabalhar com IA em desenvolvimento, pesquisa, engenharia, documentos e criação. Reúne práticas existentes em um fluxo proporcional à tarefa, com revisão independente quando ela agrega valor.
 
-**Versão 1.5** · Documentação e modelos · Português brasileiro · Licença MIT · Feito pela [Singular TEC](https://singularhub.com.br) ([@singular_tec](https://www.instagram.com/singular_tec/))
+**Versão 1.6** · Documentação e modelos · Português brasileiro · Licença MIT · Feito pela [Singular TEC](https://singularhub.com.br) ([@singular_tec](https://www.instagram.com/singular_tec/))
 
 [Começar a usar](docs/COMO-USAR.md) · [Metodologia](docs/METODOLOGIA.md) · [Revisão independente](docs/REVISAO.md) · [Histórico](CHANGELOG.md)
 
@@ -49,7 +49,9 @@ flowchart LR
 | **Qualidade gradual** | Medição do legado, correções no escopo e bloqueio verificado de regressões. |
 | **Escada de reuso** | Reaproveitar o que existe antes de escrever código, sem abrir mão do piso de segurança. |
 | **Delegação e continuidade** | Delegar quando compensa, com briefing, um escritor por arquivo e retomada conferida no estado real. |
-| **Entrada não confiável** | Auditar PR de terceiro, upstream, skill ou script como afirmação a conferir, sem executar antes da leitura estática. |
+| **Entrada não confiável** | Auditar PR de terceiro, comentário de bot, upstream, skill ou script como afirmação a conferir, sem executar antes da leitura estática. |
+| **Evidência com endereço** | Cada prova ligada ao critério e ao commit em que foi observada; prova de commit antigo está vencida. |
+| **Revisão de segurança** | Leitura com escopo fixado, caminho da entrada à operação sensível e relatório privado; nenhum achado não quer dizer seguro. |
 
 O agente principal — Codex ou Claude Code no ambiente de origem — conduz o trabalho, valida os achados do revisor e mantém a responsabilidade pela entrega. O revisor pode usar assinatura, ferramenta integrada ou API configurada e autorizada. Nenhum fornecedor é obrigatório.
 
@@ -68,6 +70,7 @@ Este repositório contém **metodologia, instruções e modelos**. Não instala 
 - [Rastreabilidade de requisitos e verificações](templates/rastreabilidade.md): conferir critérios, riscos, cobertura e resultados.
 - [Comandos oficiais do projeto](templates/comandos-projeto.md): documentar comandos e procedimentos sem adivinhações.
 - [Checklist de progresso](templates/checklist-progresso.md): mostrar o estado de um trabalho longo, com evidência para cada item feito.
+- [Passagem de tarefa](templates/passagem-de-tarefa.md): deixar trabalho inacabado pronto para outra sessão ou máquina, conferido antes de retomar.
 - [Memória de aprendizados](docs/MEMORIA.md): guardar o que evita repetir erros, reaproveitando fontes existentes.
 - [Qualidade gradual](docs/QUALIDADE.md): introduzir verificações sem misturar dívida antiga com regressões.
 - [Exemplos de aplicação](docs/EXEMPLOS.md): pesquisa, funcionalidade de software e produção criativa.
@@ -94,6 +97,7 @@ kit-producao-singular/
 │   ├── descoberta-produto.md
 │   ├── comandos-projeto.md
 │   ├── checklist-progresso.md
+│   ├── passagem-de-tarefa.md
 │   └── rastreabilidade.md
 └── licenses/
     ├── WIZE-MIT.txt
@@ -105,9 +109,9 @@ kit-producao-singular/
 
 O KPS é uma composição própria de práticas e ferramentas existentes. Não reivindica autoria de GSD, CodeGraph, princípios de Karpathy ou Wize.
 
-Os modelos de descoberta e rastreabilidade foram adaptados de `wize-trigger-map` e `wize-tea-trace` do Wize Development Kit 0.17.0, Copyright (c) 2026 Qwize. A escada de reuso, a perspectiva de subtração, o marcador de dívida e o checklist de progresso vêm do Wize 0.22.0, que credita o [Ponytail](licenses/PONYTAIL-MIT.txt) como inspiração. A [licença original](licenses/WIZE-MIT.txt) acompanha as adaptações; ela não representa uma licença geral para todo o KPS.
+Os modelos de descoberta e rastreabilidade foram adaptados de `wize-trigger-map` e `wize-tea-trace` do Wize Development Kit 0.17.0, Copyright (c) 2026 Qwize. A escada de reuso, a perspectiva de subtração, o marcador de dívida e o checklist de progresso vêm do Wize 0.22.0, que credita o [Ponytail](licenses/PONYTAIL-MIT.txt) como inspiração. A versão 1.6 acrescenta a evidência fixada por commit, a branch de trabalho antes de editar e o retorno de bots de revisão, do Wize 0.29.0, e o mapa de alcance e as regras de revisão do Ponytail 5.3.3. A [licença original](licenses/WIZE-MIT.txt) acompanha as adaptações; ela não representa uma licença geral para todo o KPS.
 
-Os padrões de comandos, memória, qualidade gradual, síntese de revisão, delegação, continuidade e adoção em projeto existente foram adaptados do Vibe Coding Toolkit, Copyright (c) 2026 Matheus Gomes. A [licença MIT](licenses/VIBE-CODING-TOOLKIT-MIT.txt) foi preservada. Consulte o [mapa de origens](docs/ORIGENS.md) para as referências exatas. As adaptações não incluem código executável nem instalação de ferramentas.
+Os padrões de comandos, memória, qualidade gradual, síntese de revisão, delegação, continuidade, adoção em projeto existente, passagem de tarefa, revisão de segurança e conferência do ambiente foram adaptados do Vibe Coding Toolkit, Copyright (c) 2026 Matheus Gomes. A [licença MIT](licenses/VIBE-CODING-TOOLKIT-MIT.txt) foi preservada. Consulte o [mapa de origens](docs/ORIGENS.md) para as referências exatas. As adaptações não incluem código executável nem instalação de ferramentas.
 
 ## Licença
 

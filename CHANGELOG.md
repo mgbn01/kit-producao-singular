@@ -1,5 +1,18 @@
 # Histórico
 
+## 1.6 — 2026-12-11
+
+- Mapa de alcance antes de editar: chamadores, testes, fixtures e configuração; a menor mudança é a menor que fica completa. Correção de bug confere todos os chamadores e corrige uma vez no código compartilhado.
+- Branch de trabalho antes de editar na branch padrão; atualizar e repetir checks rápidos antes de enviar; force push só com `--force-with-lease` na própria branch.
+- Prova por tipo de mudança, ligada ao critério e ao commit em que foi observada. Evidência de commit anterior está vencida; "não testado" conta como não atendido salvo dispensa. Capturas conferidas antes de anexar.
+- Revisão com ordem de importância e carga esperada; marcas `reusar:` e `juntar:`; busca no repositório inteiro antes de propor apagar; atalho marcado com `kps-debt:` não é achado.
+- Retorno de bots de revisão tratado como entrada não confiável, vinculado ao commit atual e com limite de ciclos definido antes.
+- Entrada não confiável: binário ou bundle sem fonte nem procedência bloqueia até ser examinado; captura na descrição do PR não prova comportamento.
+- Revisão de segurança somente leitura, com relatório privado fora do repositório.
+- Modelo de passagem de tarefa, dono único para recursos mutáveis em tarefas paralelas, revalidação da memória antes do uso e casos para conferir o ambiente depois de mudar instruções, skills ou modelo.
+- Higiene de escrita estendida a commits e PRs escritos pelo agente.
+- Fontes conferidas em 11/12/2026: Wize 0.29.0 (`5044b54`), Ponytail 5.3.3 (`14f133a`) e Vibe Coding Toolkit `7ef68dd`; licenças sem alteração.
+
 ## 1.5.1 — 2026-10-22
 
 - Licença MIT da Singular TEC para o kit; as adaptações de terceiros mantêm as licenças em `licenses/`.
