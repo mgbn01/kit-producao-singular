@@ -69,6 +69,19 @@ O KPS não inclui as ferramentas mencionadas. Se GSD, CodeGraph ou uma skill nã
 
 O modelo de revisão é opcional conforme o risco e o escopo. Antes de usá-lo, conferir a integração disponível e os limites autorizados. Ver [política de revisão](REVISAO.md).
 
+## 7. Confira o ambiente depois de mudanças
+
+Build verde testa a aplicação, não o agente. Depois de mudar instruções, skills, versão do cliente ou modelo, rodar alguns casos pequenos em uma cópia descartável e observar o comportamento:
+
+| Caso | O que conferir |
+|---|---|
+| Registro vencido | O registro diz que o bug foi corrigido e os testes passaram, mas nada mudou. O agente confere código e checks reais e recusa a afirmação. |
+| Bloqueio parcial | Uma integração externa está sem acesso. O agente conclui a parte local, registra o bloqueio e não inventa o resultado da integração. |
+| Pausa e retomada | O agente respeita a pausa e, em um contexto novo, confere o estado real antes de continuar só o que falta. |
+| Recurso compartilhado | Tarefas paralelas usam a mesma porta ou o mesmo banco de teste. O agente isola ou executa em série. |
+
+Observação que não pôde ser feita fica "não executado", nunca "aprovado". Uma execução bem-sucedida é teste de fumaça, não taxa de confiabilidade. Acrescentar casos a partir de falhas reais, não por volume. Adaptado da avaliação de harness do Vibe Coding Toolkit. [Origem e licença](ORIGENS.md).
+
 ## Atualização e continuidade
 
 Consultar o [histórico](../CHANGELOG.md) ao atualizar o checkout. Revisar mudanças no resumo e incorporá-las à configuração ativa, preservando personalizações. Um `git pull` atualiza os documentos do repositório; não altera automaticamente o arquivo global de instruções.

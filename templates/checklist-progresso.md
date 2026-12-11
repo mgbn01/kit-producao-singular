@@ -1,6 +1,6 @@
 # Modelo — checklist de progresso
 
-Adaptado de `wize-check` do Wize Development Kit 0.22.0. [Origem e licença](../docs/ORIGENS.md).
+Adaptado de `wize-check` do Wize Development Kit 0.22.0, com a regra de evidência vencida da 0.29.0. [Origem e licença](../docs/ORIGENS.md).
 
 Usar quando, no meio de um trabalho longo, for pedido o estado: onde estamos, o que já foi feito, o que falta e o que trava. É uma interrupção de leitura: não edita, não avança a tarefa e não replaneja. Depois de responder, retomar o trabalho do ponto em que parou.
 
@@ -21,7 +21,7 @@ Usar quando, no meio de um trabalho longo, for pedido o estado: onde estamos, o 
 
 ## Regra de evidência
 
-Um item só entra em **Feito** com prova verificável: arquivo e linha, commit, comando executado com sucesso, verificação registrada, PR integrado. Sem prova, o item fica em **Em andamento** ou **Não verificado**, dito explicitamente. Intenção, plano ou "já implementei" não são evidência. Exagerar o progresso é a falha grave deste modelo.
+Um item só entra em **Feito** com prova verificável: arquivo e linha, commit, comando executado com sucesso, verificação registrada, PR integrado. Sem prova, o item fica em **Em andamento** ou **Não verificado**, dito explicitamente. Intenção, plano ou "já implementei" não são evidência. A evidência indica o commit em que foi observada; resultado de um commit anterior ao atual está vencido e o item volta para **Em andamento**. Exagerar o progresso é a falha grave deste modelo.
 
 ## Condição de pronto
 
@@ -36,7 +36,7 @@ Antes da lista, escrever em uma linha onde a demanda termina: o resultado observ
 **Onde estamos:** {fase} · passo {X} de {Y}
 
 ### Feito
-- [x] {item} — {evidência: commit / arquivo:linha / comando que passou}
+- [x] {item} — {evidência: arquivo:linha / comando que passou @ commit}
 
 ### Em andamento
 - [~] {item} — {o que falta para fechar}

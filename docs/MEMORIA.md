@@ -29,5 +29,6 @@ No detalhe, registrar contexto, evidência ou decisão do usuário, consequênci
 3. Para mover um detalhe, criar ou atualizar o destino e lê-lo de volta. Só depois de confirmar conteúdo e acesso, atualizar os links e retirar a cópia redundante quando autorizado.
 4. Se a confirmação falhar, preservar o original. Manter uma referência no índice para o material arquivado que ainda seja útil.
 5. Quando uma decisão mudar, marcar a anterior como substituída e apontar para a nova. Não apagar a justificativa histórica sem necessidade.
+6. Antes de usar uma entrada, conferir a fonte e a condição de revalidação contra o estado atual. Entrada vencida é revalidada ou marcada como substituída. Nunca inventar data ou evidência de confirmação.
 
 Esta memória pertence ao projeto. Ela não autoriza habilitar memória persistente no provedor do modelo revisor.
